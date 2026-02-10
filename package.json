@@ -1,0 +1,26 @@
+{
+  "name": "skylark-drone-coordinator",
+  "version": "1.0.0",
+  "description": "AI-powered drone operations coordinator for Skylark Drones",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s .",
+    "deploy": "vercel"
+  },
+  "keywords": [
+    "drone",
+    "operations",
+    "ai",
+    "coordinator",
+    "react"
+  ],
+  "author": "Claude (Anthropic AI)",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
