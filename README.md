@@ -1,4 +1,4 @@
-# Skylark Drone Operations Coordinator AI Agent
+# Drone Operations Coordinator AI Agent
 
 An AI-powered conversational interface for managing drone operations, pilot assignments, and mission coordination.
 
